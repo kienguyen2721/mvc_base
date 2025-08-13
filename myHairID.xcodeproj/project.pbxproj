@@ -1,0 +1,868 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1E3E4B433832CA6B51F7E4EF /* Pods_myHairID.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 006822D44CFDFA238BBFE63F /* Pods_myHairID.framework */; };
+		285801F32E4C3B7900A507CC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 285801EA2E4C3B7900A507CC /* Assets.xcassets */; };
+		285801F52E4C3B7900A507CC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 285801ED2E4C3B7900A507CC /* LaunchScreen.storyboard */; };
+		285801F62E4C3B7900A507CC /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 285801EF2E4C3B7900A507CC /* Main.storyboard */; };
+		285801F72E4C3B7900A507CC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285801E92E4C3B7900A507CC /* AppDelegate.swift */; };
+		285801F92E4C3B7900A507CC /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285801F12E4C3B7900A507CC /* ViewController.swift */; };
+		285801FD2E4C3DE600A507CC /* Alias.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285801FC2E4C3DE600A507CC /* Alias.swift */; };
+		285802002E4C3E1500A507CC /* BaseVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285801FF2E4C3E1500A507CC /* BaseVC.swift */; };
+		285802022E4C3E1C00A507CC /* BaseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802012E4C3E1C00A507CC /* BaseView.swift */; };
+		285802042E4C3E2C00A507CC /* UIDevice+Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802032E4C3E2C00A507CC /* UIDevice+Ext.swift */; };
+		285802062E4C3E7B00A507CC /* View+Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802052E4C3E7B00A507CC /* View+Ext.swift */; };
+		285802082E4C3EA100A507CC /* Payer+Util.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802072E4C3EA100A507CC /* Payer+Util.swift */; };
+		2858020A2E4C3EF800A507CC /* Permision+Util.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802092E4C3EF800A507CC /* Permision+Util.swift */; };
+		2858020C2E4C3F0700A507CC /* Defaults+Util.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2858020B2E4C3F0700A507CC /* Defaults+Util.swift */; };
+		2858020E2E4C3F2A00A507CC /* Crypto+Util.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2858020D2E4C3F2A00A507CC /* Crypto+Util.swift */; };
+		285802102E4C3F4000A507CC /* Bundle-Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2858020F2E4C3F4000A507CC /* Bundle-Ext.swift */; };
+		285802122E4C3F5000A507CC /* FileManager-Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802112E4C3F5000A507CC /* FileManager-Ext.swift */; };
+		285802142E4C3F6500A507CC /* Reusable-Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802132E4C3F6500A507CC /* Reusable-Ext.swift */; };
+		285802162E4C3F6B00A507CC /* Reach.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802152E4C3F6B00A507CC /* Reach.swift */; };
+		285802182E4C3F7700A507CC /* DateHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802172E4C3F7700A507CC /* DateHelper.swift */; };
+		2858021A2E4C3F8A00A507CC /* UILabel+Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802192E4C3F8A00A507CC /* UILabel+Ext.swift */; };
+		2858021C2E4C3FB200A507CC /* GradientView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2858021B2E4C3FB200A507CC /* GradientView.swift */; };
+		285802282E4C40C800A507CC /* Configs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802272E4C40C800A507CC /* Configs.swift */; };
+		2858022F2E4C411C00A507CC /* DNFileManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2858022E2E4C411C00A507CC /* DNFileManager.swift */; };
+		285802312E4C412B00A507CC /* AnalyticsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802302E4C412B00A507CC /* AnalyticsManager.swift */; };
+		285802332E4C414500A507CC /* RateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802322E4C414500A507CC /* RateManager.swift */; };
+		285802372E4C41CD00A507CC /* LibsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802362E4C41CD00A507CC /* LibsManager.swift */; };
+		2858023A2E4C41F500A507CC /* DNRemoteHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802392E4C41F500A507CC /* DNRemoteHelper.swift */; };
+		2858023D2E4C421300A507CC /* DNAdHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2858023C2E4C421300A507CC /* DNAdHelper.swift */; };
+		2858023F2E4C422000A507CC /* DNFullHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2858023E2E4C422000A507CC /* DNFullHelper.swift */; };
+		285802412E4C423000A507CC /* DNRewardHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802402E4C423000A507CC /* DNRewardHelper.swift */; };
+		285802432E4C423800A507CC /* DNAdBase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 285802422E4C423800A507CC /* DNAdBase.swift */; };
+		28818E4D2E4C467F007CBDC9 /* DNRespone.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28818E4C2E4C467F007CBDC9 /* DNRespone.swift */; };
+		28818E4F2E4C4688007CBDC9 /* MoyaManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28818E4E2E4C4688007CBDC9 /* MoyaManager.swift */; };
+		28818E512E4C4693007CBDC9 /* RestApi.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28818E502E4C4693007CBDC9 /* RestApi.swift */; };
+		28818E532E4C46D4007CBDC9 /* RealmRespository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28818E522E4C46D4007CBDC9 /* RealmRespository.swift */; };
+		28818E552E4C46E5007CBDC9 /* DomainConvertibleType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28818E542E4C46E5007CBDC9 /* DomainConvertibleType.swift */; };
+		28818E572E4C46EF007CBDC9 /* RealmRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28818E562E4C46EF007CBDC9 /* RealmRepresentable.swift */; };
+		28818E5C2E4C471F007CBDC9 /* RMHair.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28818E5B2E4C471F007CBDC9 /* RMHair.swift */; };
+		28818E5F2E4C474B007CBDC9 /* RMUseCaseProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28818E5E2E4C474B007CBDC9 /* RMUseCaseProvider.swift */; };
+		28818E612E4C4753007CBDC9 /* RMHairUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28818E602E4C4753007CBDC9 /* RMHairUseCase.swift */; };
+		28818E632E4C47A5007CBDC9 /* R.generated.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28818E622E4C47A5007CBDC9 /* R.generated.swift */; };
+		28818E662E4C4822007CBDC9 /* UseCaseProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28818E652E4C4822007CBDC9 /* UseCaseProvider.swift */; };
+		28818E682E4C4830007CBDC9 /* HairUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28818E672E4C4830007CBDC9 /* HairUseCase.swift */; };
+		28818E6A2E4C484E007CBDC9 /* Hair.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28818E692E4C484E007CBDC9 /* Hair.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		006822D44CFDFA238BBFE63F /* Pods_myHairID.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_myHairID.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		11ECD17383E111EB1B68A978 /* Pods-myHairID.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-myHairID.release.xcconfig"; path = "Target Support Files/Pods-myHairID/Pods-myHairID.release.xcconfig"; sourceTree = "<group>"; };
+		285801D12E4C3B7300A507CC /* myHairID.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = myHairID.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		285801E92E4C3B7900A507CC /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		285801EA2E4C3B7900A507CC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		285801EB2E4C3B7900A507CC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		285801EC2E4C3B7900A507CC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		285801EE2E4C3B7900A507CC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		285801F12E4C3B7900A507CC /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		285801FC2E4C3DE600A507CC /* Alias.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Alias.swift; sourceTree = "<group>"; };
+		285801FF2E4C3E1500A507CC /* BaseVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseVC.swift; sourceTree = "<group>"; };
+		285802012E4C3E1C00A507CC /* BaseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseView.swift; sourceTree = "<group>"; };
+		285802032E4C3E2C00A507CC /* UIDevice+Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIDevice+Ext.swift"; sourceTree = "<group>"; };
+		285802052E4C3E7B00A507CC /* View+Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+Ext.swift"; sourceTree = "<group>"; };
+		285802072E4C3EA100A507CC /* Payer+Util.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Payer+Util.swift"; sourceTree = "<group>"; };
+		285802092E4C3EF800A507CC /* Permision+Util.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Permision+Util.swift"; sourceTree = "<group>"; };
+		2858020B2E4C3F0700A507CC /* Defaults+Util.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Defaults+Util.swift"; sourceTree = "<group>"; };
+		2858020D2E4C3F2A00A507CC /* Crypto+Util.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crypto+Util.swift"; sourceTree = "<group>"; };
+		2858020F2E4C3F4000A507CC /* Bundle-Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Bundle-Ext.swift"; sourceTree = "<group>"; };
+		285802112E4C3F5000A507CC /* FileManager-Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FileManager-Ext.swift"; sourceTree = "<group>"; };
+		285802132E4C3F6500A507CC /* Reusable-Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Reusable-Ext.swift"; sourceTree = "<group>"; };
+		285802152E4C3F6B00A507CC /* Reach.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reach.swift; sourceTree = "<group>"; };
+		285802172E4C3F7700A507CC /* DateHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateHelper.swift; sourceTree = "<group>"; };
+		285802192E4C3F8A00A507CC /* UILabel+Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UILabel+Ext.swift"; sourceTree = "<group>"; };
+		2858021B2E4C3FB200A507CC /* GradientView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradientView.swift; sourceTree = "<group>"; };
+		285802272E4C40C800A507CC /* Configs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Configs.swift; sourceTree = "<group>"; };
+		2858022E2E4C411C00A507CC /* DNFileManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNFileManager.swift; sourceTree = "<group>"; };
+		285802302E4C412B00A507CC /* AnalyticsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsManager.swift; sourceTree = "<group>"; };
+		285802322E4C414500A507CC /* RateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RateManager.swift; sourceTree = "<group>"; };
+		285802362E4C41CD00A507CC /* LibsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibsManager.swift; sourceTree = "<group>"; };
+		285802392E4C41F500A507CC /* DNRemoteHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNRemoteHelper.swift; sourceTree = "<group>"; };
+		2858023C2E4C421300A507CC /* DNAdHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNAdHelper.swift; sourceTree = "<group>"; };
+		2858023E2E4C422000A507CC /* DNFullHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNFullHelper.swift; sourceTree = "<group>"; };
+		285802402E4C423000A507CC /* DNRewardHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNRewardHelper.swift; sourceTree = "<group>"; };
+		285802422E4C423800A507CC /* DNAdBase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNAdBase.swift; sourceTree = "<group>"; };
+		28818E4C2E4C467F007CBDC9 /* DNRespone.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNRespone.swift; sourceTree = "<group>"; };
+		28818E4E2E4C4688007CBDC9 /* MoyaManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoyaManager.swift; sourceTree = "<group>"; };
+		28818E502E4C4693007CBDC9 /* RestApi.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestApi.swift; sourceTree = "<group>"; };
+		28818E522E4C46D4007CBDC9 /* RealmRespository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealmRespository.swift; sourceTree = "<group>"; };
+		28818E542E4C46E5007CBDC9 /* DomainConvertibleType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainConvertibleType.swift; sourceTree = "<group>"; };
+		28818E562E4C46EF007CBDC9 /* RealmRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealmRepresentable.swift; sourceTree = "<group>"; };
+		28818E5B2E4C471F007CBDC9 /* RMHair.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RMHair.swift; sourceTree = "<group>"; };
+		28818E5E2E4C474B007CBDC9 /* RMUseCaseProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RMUseCaseProvider.swift; sourceTree = "<group>"; };
+		28818E602E4C4753007CBDC9 /* RMHairUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RMHairUseCase.swift; sourceTree = "<group>"; };
+		28818E622E4C47A5007CBDC9 /* R.generated.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = R.generated.swift; path = ../../hairID/R.generated.swift; sourceTree = SOURCE_ROOT; };
+		28818E642E4C47BA007CBDC9 /* Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Header.h; sourceTree = "<group>"; };
+		28818E652E4C4822007CBDC9 /* UseCaseProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UseCaseProvider.swift; sourceTree = "<group>"; };
+		28818E672E4C4830007CBDC9 /* HairUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HairUseCase.swift; sourceTree = "<group>"; };
+		28818E692E4C484E007CBDC9 /* Hair.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hair.swift; sourceTree = "<group>"; };
+		389DBAEA2EA563EB438A5D98 /* Pods-myHairID.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-myHairID.debug.xcconfig"; path = "Target Support Files/Pods-myHairID/Pods-myHairID.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		285801CE2E4C3B7300A507CC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1E3E4B433832CA6B51F7E4EF /* Pods_myHairID.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0DE192E3C4F3F20C94AAA8A9 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				389DBAEA2EA563EB438A5D98 /* Pods-myHairID.debug.xcconfig */,
+				11ECD17383E111EB1B68A978 /* Pods-myHairID.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		285801C82E4C3B7300A507CC = {
+			isa = PBXGroup;
+			children = (
+				285801F22E4C3B7900A507CC /* myHairID */,
+				285801D22E4C3B7300A507CC /* Products */,
+				0DE192E3C4F3F20C94AAA8A9 /* Pods */,
+				5EDFC31A0A70F80DEC56B921 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		285801D22E4C3B7300A507CC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				285801D12E4C3B7300A507CC /* myHairID.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		285801F22E4C3B7900A507CC /* myHairID */ = {
+			isa = PBXGroup;
+			children = (
+				285801EB2E4C3B7900A507CC /* Info.plist */,
+				285801FB2E4C3DDB00A507CC /* Alias */,
+				285801FA2E4C3D8E00A507CC /* Application */,
+				285801FE2E4C3E0800A507CC /* Common */,
+				2858021D2E4C400500A507CC /* Configs */,
+				2858021E2E4C401900A507CC /* Domain */,
+				2858021F2E4C401F00A507CC /* Firebase */,
+				285802202E4C402800A507CC /* Managers */,
+				285802212E4C403300A507CC /* Modules */,
+				285802222E4C403D00A507CC /* NetworkPlatform */,
+				285802232E4C405000A507CC /* RealmPlatform */,
+				285802242E4C405A00A507CC /* Res */,
+				285802252E4C405F00A507CC /* StoryBoard */,
+				285802262E4C407100A507CC /* Views */,
+			);
+			path = myHairID;
+			sourceTree = "<group>";
+		};
+		285801FA2E4C3D8E00A507CC /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				285801E92E4C3B7900A507CC /* AppDelegate.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		285801FB2E4C3DDB00A507CC /* Alias */ = {
+			isa = PBXGroup;
+			children = (
+				285801FC2E4C3DE600A507CC /* Alias.swift */,
+			);
+			path = Alias;
+			sourceTree = "<group>";
+		};
+		285801FE2E4C3E0800A507CC /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				285801FF2E4C3E1500A507CC /* BaseVC.swift */,
+				285802012E4C3E1C00A507CC /* BaseView.swift */,
+				285802032E4C3E2C00A507CC /* UIDevice+Ext.swift */,
+				285802052E4C3E7B00A507CC /* View+Ext.swift */,
+				285802072E4C3EA100A507CC /* Payer+Util.swift */,
+				285802092E4C3EF800A507CC /* Permision+Util.swift */,
+				2858020B2E4C3F0700A507CC /* Defaults+Util.swift */,
+				2858020D2E4C3F2A00A507CC /* Crypto+Util.swift */,
+				2858020F2E4C3F4000A507CC /* Bundle-Ext.swift */,
+				285802112E4C3F5000A507CC /* FileManager-Ext.swift */,
+				285802132E4C3F6500A507CC /* Reusable-Ext.swift */,
+				285802152E4C3F6B00A507CC /* Reach.swift */,
+				285802172E4C3F7700A507CC /* DateHelper.swift */,
+				285802192E4C3F8A00A507CC /* UILabel+Ext.swift */,
+				2858021B2E4C3FB200A507CC /* GradientView.swift */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		2858021D2E4C400500A507CC /* Configs */ = {
+			isa = PBXGroup;
+			children = (
+				285802272E4C40C800A507CC /* Configs.swift */,
+			);
+			path = Configs;
+			sourceTree = "<group>";
+		};
+		2858021E2E4C401900A507CC /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				285802292E4C40CB00A507CC /* Entries */,
+				2858022A2E4C40DD00A507CC /* UseCases */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		2858021F2E4C401F00A507CC /* Firebase */ = {
+			isa = PBXGroup;
+			children = (
+				2858022B2E4C40EA00A507CC /* Prod */,
+				2858022C2E4C40F400A507CC /* Dev */,
+			);
+			path = Firebase;
+			sourceTree = "<group>";
+		};
+		285802202E4C402800A507CC /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				2858022D2E4C410500A507CC /* Remote&Ads */,
+				285802322E4C414500A507CC /* RateManager.swift */,
+				285802362E4C41CD00A507CC /* LibsManager.swift */,
+				285802302E4C412B00A507CC /* AnalyticsManager.swift */,
+				2858022E2E4C411C00A507CC /* DNFileManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		285802212E4C403300A507CC /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				285801F12E4C3B7900A507CC /* ViewController.swift */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		285802222E4C403D00A507CC /* NetworkPlatform */ = {
+			isa = PBXGroup;
+			children = (
+				28818E4C2E4C467F007CBDC9 /* DNRespone.swift */,
+				28818E4E2E4C4688007CBDC9 /* MoyaManager.swift */,
+				28818E502E4C4693007CBDC9 /* RestApi.swift */,
+			);
+			path = NetworkPlatform;
+			sourceTree = "<group>";
+		};
+		285802232E4C405000A507CC /* RealmPlatform */ = {
+			isa = PBXGroup;
+			children = (
+				28818E582E4C46F3007CBDC9 /* Repository */,
+				28818E592E4C46FF007CBDC9 /* Convertion */,
+				28818E5A2E4C4712007CBDC9 /* Entinities */,
+				28818E5D2E4C472F007CBDC9 /* UseCases */,
+			);
+			path = RealmPlatform;
+			sourceTree = "<group>";
+		};
+		285802242E4C405A00A507CC /* Res */ = {
+			isa = PBXGroup;
+			children = (
+				28818E622E4C47A5007CBDC9 /* R.generated.swift */,
+				285801EA2E4C3B7900A507CC /* Assets.xcassets */,
+				28818E642E4C47BA007CBDC9 /* Header.h */,
+			);
+			path = Res;
+			sourceTree = "<group>";
+		};
+		285802252E4C405F00A507CC /* StoryBoard */ = {
+			isa = PBXGroup;
+			children = (
+				285801ED2E4C3B7900A507CC /* LaunchScreen.storyboard */,
+				285801EF2E4C3B7900A507CC /* Main.storyboard */,
+			);
+			path = StoryBoard;
+			sourceTree = "<group>";
+		};
+		285802262E4C407100A507CC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		285802292E4C40CB00A507CC /* Entries */ = {
+			isa = PBXGroup;
+			children = (
+				28818E692E4C484E007CBDC9 /* Hair.swift */,
+			);
+			path = Entries;
+			sourceTree = "<group>";
+		};
+		2858022A2E4C40DD00A507CC /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+				28818E652E4C4822007CBDC9 /* UseCaseProvider.swift */,
+				28818E672E4C4830007CBDC9 /* HairUseCase.swift */,
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		2858022B2E4C40EA00A507CC /* Prod */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Prod;
+			sourceTree = "<group>";
+		};
+		2858022C2E4C40F400A507CC /* Dev */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Dev;
+			sourceTree = "<group>";
+		};
+		2858022D2E4C410500A507CC /* Remote&Ads */ = {
+			isa = PBXGroup;
+			children = (
+				285802382E4C41E000A507CC /* DNRemoteHelper */,
+				2858023B2E4C41FB00A507CC /* DNAdHelper */,
+			);
+			path = "Remote&Ads";
+			sourceTree = "<group>";
+		};
+		285802382E4C41E000A507CC /* DNRemoteHelper */ = {
+			isa = PBXGroup;
+			children = (
+				285802392E4C41F500A507CC /* DNRemoteHelper.swift */,
+			);
+			path = DNRemoteHelper;
+			sourceTree = "<group>";
+		};
+		2858023B2E4C41FB00A507CC /* DNAdHelper */ = {
+			isa = PBXGroup;
+			children = (
+				2858023C2E4C421300A507CC /* DNAdHelper.swift */,
+				2858023E2E4C422000A507CC /* DNFullHelper.swift */,
+				285802402E4C423000A507CC /* DNRewardHelper.swift */,
+				285802422E4C423800A507CC /* DNAdBase.swift */,
+			);
+			path = DNAdHelper;
+			sourceTree = "<group>";
+		};
+		28818E582E4C46F3007CBDC9 /* Repository */ = {
+			isa = PBXGroup;
+			children = (
+				28818E522E4C46D4007CBDC9 /* RealmRespository.swift */,
+			);
+			path = Repository;
+			sourceTree = "<group>";
+		};
+		28818E592E4C46FF007CBDC9 /* Convertion */ = {
+			isa = PBXGroup;
+			children = (
+				28818E542E4C46E5007CBDC9 /* DomainConvertibleType.swift */,
+				28818E562E4C46EF007CBDC9 /* RealmRepresentable.swift */,
+			);
+			path = Convertion;
+			sourceTree = "<group>";
+		};
+		28818E5A2E4C4712007CBDC9 /* Entinities */ = {
+			isa = PBXGroup;
+			children = (
+				28818E5B2E4C471F007CBDC9 /* RMHair.swift */,
+			);
+			path = Entinities;
+			sourceTree = "<group>";
+		};
+		28818E5D2E4C472F007CBDC9 /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+				28818E5E2E4C474B007CBDC9 /* RMUseCaseProvider.swift */,
+				28818E602E4C4753007CBDC9 /* RMHairUseCase.swift */,
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		5EDFC31A0A70F80DEC56B921 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				006822D44CFDFA238BBFE63F /* Pods_myHairID.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		285801D02E4C3B7300A507CC /* myHairID */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 285801E42E4C3B7500A507CC /* Build configuration list for PBXNativeTarget "myHairID" */;
+			buildPhases = (
+				9EFAC79305420217AE88BC1F /* [CP] Check Pods Manifest.lock */,
+				28818E6C2E4C493C007CBDC9 /* BF Setup Firebase Environment GoogleService-Info.plist */,
+				28818E6D2E4C4965007CBDC9 /* BF R.swift */,
+				285801CD2E4C3B7300A507CC /* Sources */,
+				285801CE2E4C3B7300A507CC /* Frameworks */,
+				285801CF2E4C3B7300A507CC /* Resources */,
+				17FD01EE7EBD8DCC67A803F8 /* [CP] Embed Pods Frameworks */,
+				28818E6F2E4C4A07007CBDC9 /* BF Firebase Crashlytics SDK */,
+				C805306FC0FBDC5E5973AEB0 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = myHairID;
+			productName = myHairID;
+			productReference = 285801D12E4C3B7300A507CC /* myHairID.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		285801C92E4C3B7300A507CC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					285801D02E4C3B7300A507CC = {
+						CreatedOnToolsVersion = 16.1;
+					};
+				};
+			};
+			buildConfigurationList = 285801CC2E4C3B7300A507CC /* Build configuration list for PBXProject "myHairID" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 285801C82E4C3B7300A507CC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 285801D22E4C3B7300A507CC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				285801D02E4C3B7300A507CC /* myHairID */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		285801CF2E4C3B7300A507CC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				285801F32E4C3B7900A507CC /* Assets.xcassets in Resources */,
+				285801F52E4C3B7900A507CC /* LaunchScreen.storyboard in Resources */,
+				285801F62E4C3B7900A507CC /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		17FD01EE7EBD8DCC67A803F8 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-myHairID/Pods-myHairID-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-myHairID/Pods-myHairID-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-myHairID/Pods-myHairID-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		28818E6C2E4C493C007CBDC9 /* BF Setup Firebase Environment GoogleService-Info.plist */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "BF Setup Firebase Environment GoogleService-Info.plist";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Name of the resource we're selectively copying\nGOOGLESERVICE_INFO_PLIST=GoogleService-Info.plist\n\n# Get references to dev and prod versions of the GoogleService-Info.plist\n# NOTE: These should only live on the file system and should NOT be part of the target (since we'll be adding them to the target manually)\nGOOGLESERVICE_INFO_DEV=${PROJECT_DIR}/${TARGET_NAME}/Firebase/Dev/${GOOGLESERVICE_INFO_PLIST}\nGOOGLESERVICE_INFO_PROD=${PROJECT_DIR}/${TARGET_NAME}/Firebase/Prod/${GOOGLESERVICE_INFO_PLIST}\n\n# Make sure the dev version of GoogleService-Info.plist exists\necho \"Looking for ${GOOGLESERVICE_INFO_PLIST} in ${GOOGLESERVICE_INFO_DEV}\"\nif [ ! -f $GOOGLESERVICE_INFO_DEV ]\nthen\n    echo \"No Development GoogleService-Info.plist found. Please ensure it's in the proper directory.\"\n    exit 1\nfi\n\n# Make sure the prod version of GoogleService-Info.plist exists\necho \"Looking for ${GOOGLESERVICE_INFO_PLIST} in ${GOOGLESERVICE_INFO_PROD}\"\nif [ ! -f $GOOGLESERVICE_INFO_PROD ]\nthen\n    echo \"No Production GoogleService-Info.plist found. Please ensure it's in the proper directory.\"\n    exit 1\nfi\n\n# Get a reference to the destination location for the GoogleService-Info.plist\nPLIST_DESTINATION=${BUILT_PRODUCTS_DIR}/${PRODUCT_NAME}.app\necho \"Will copy ${GOOGLESERVICE_INFO_PLIST} to final destination: ${PLIST_DESTINATION}\"\n\n# Copy over the prod GoogleService-Info.plist for Release builds\nif [ \"${CONFIGURATION}\" == \"Release\" ]\nthen\n    echo \"Using ${GOOGLESERVICE_INFO_PROD}\"\n    cp \"${GOOGLESERVICE_INFO_PROD}\" \"${PLIST_DESTINATION}\"\nelse\n    echo \"Using ${GOOGLESERVICE_INFO_DEV}\"\n    cp \"${GOOGLESERVICE_INFO_DEV}\" \"${PLIST_DESTINATION}\"\nfi\n";
+		};
+		28818E6D2E4C4965007CBDC9 /* BF R.swift */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$TEMP_DIR/rswift-lastrun",
+			);
+			name = "BF R.swift";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				$SRCROOT/R.generated.swift,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"$PODS_ROOT/R.swift/rswift\" generate \"$SRCROOT/R.generated.swift\"\n";
+		};
+		28818E6F2E4C4A07007CBDC9 /* BF Firebase Crashlytics SDK */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}",
+				"$(SRCROOT)/$(BUILT_PRODUCTS_DIR)/$(INFOPLIST_PATH)",
+			);
+			name = "BF Firebase Crashlytics SDK";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Type a script or drag a script file from your workspace to insert its path.\n\"${PODS_ROOT}/FirebaseCrashlytics/run\"\n#https://stackoverflow.com/questions/63704911/firebasecrashlytics-run-no-such-file-or-directory-error-while-building-the-app\n";
+		};
+		9EFAC79305420217AE88BC1F /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-myHairID-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C805306FC0FBDC5E5973AEB0 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-myHairID/Pods-myHairID-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-myHairID/Pods-myHairID-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-myHairID/Pods-myHairID-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		285801CD2E4C3B7300A507CC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2858021C2E4C3FB200A507CC /* GradientView.swift in Sources */,
+				285802372E4C41CD00A507CC /* LibsManager.swift in Sources */,
+				2858020C2E4C3F0700A507CC /* Defaults+Util.swift in Sources */,
+				285802062E4C3E7B00A507CC /* View+Ext.swift in Sources */,
+				285801FD2E4C3DE600A507CC /* Alias.swift in Sources */,
+				28818E4F2E4C4688007CBDC9 /* MoyaManager.swift in Sources */,
+				2858020A2E4C3EF800A507CC /* Permision+Util.swift in Sources */,
+				285801F72E4C3B7900A507CC /* AppDelegate.swift in Sources */,
+				2858020E2E4C3F2A00A507CC /* Crypto+Util.swift in Sources */,
+				285802022E4C3E1C00A507CC /* BaseView.swift in Sources */,
+				285802102E4C3F4000A507CC /* Bundle-Ext.swift in Sources */,
+				285802182E4C3F7700A507CC /* DateHelper.swift in Sources */,
+				2858023F2E4C422000A507CC /* DNFullHelper.swift in Sources */,
+				28818E5C2E4C471F007CBDC9 /* RMHair.swift in Sources */,
+				2858021A2E4C3F8A00A507CC /* UILabel+Ext.swift in Sources */,
+				2858022F2E4C411C00A507CC /* DNFileManager.swift in Sources */,
+				285802162E4C3F6B00A507CC /* Reach.swift in Sources */,
+				28818E6A2E4C484E007CBDC9 /* Hair.swift in Sources */,
+				28818E612E4C4753007CBDC9 /* RMHairUseCase.swift in Sources */,
+				28818E5F2E4C474B007CBDC9 /* RMUseCaseProvider.swift in Sources */,
+				285801F92E4C3B7900A507CC /* ViewController.swift in Sources */,
+				285802042E4C3E2C00A507CC /* UIDevice+Ext.swift in Sources */,
+				285802412E4C423000A507CC /* DNRewardHelper.swift in Sources */,
+				28818E662E4C4822007CBDC9 /* UseCaseProvider.swift in Sources */,
+				28818E512E4C4693007CBDC9 /* RestApi.swift in Sources */,
+				28818E572E4C46EF007CBDC9 /* RealmRepresentable.swift in Sources */,
+				285802312E4C412B00A507CC /* AnalyticsManager.swift in Sources */,
+				28818E632E4C47A5007CBDC9 /* R.generated.swift in Sources */,
+				28818E532E4C46D4007CBDC9 /* RealmRespository.swift in Sources */,
+				285802122E4C3F5000A507CC /* FileManager-Ext.swift in Sources */,
+				28818E4D2E4C467F007CBDC9 /* DNRespone.swift in Sources */,
+				285802332E4C414500A507CC /* RateManager.swift in Sources */,
+				2858023A2E4C41F500A507CC /* DNRemoteHelper.swift in Sources */,
+				285802142E4C3F6500A507CC /* Reusable-Ext.swift in Sources */,
+				28818E682E4C4830007CBDC9 /* HairUseCase.swift in Sources */,
+				2858023D2E4C421300A507CC /* DNAdHelper.swift in Sources */,
+				285802082E4C3EA100A507CC /* Payer+Util.swift in Sources */,
+				285802432E4C423800A507CC /* DNAdBase.swift in Sources */,
+				285802002E4C3E1500A507CC /* BaseVC.swift in Sources */,
+				285802282E4C40C800A507CC /* Configs.swift in Sources */,
+				28818E552E4C46E5007CBDC9 /* DomainConvertibleType.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		285801ED2E4C3B7900A507CC /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				285801EC2E4C3B7900A507CC /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		285801EF2E4C3B7900A507CC /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				285801EE2E4C3B7900A507CC /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		285801E52E4C3B7500A507CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 389DBAEA2EA563EB438A5D98 /* Pods-myHairID.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2VDTLWT96R;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = myHairID/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = bareFeet.myHairID;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		285801E62E4C3B7500A507CC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 11ECD17383E111EB1B68A978 /* Pods-myHairID.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2VDTLWT96R;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = myHairID/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = bareFeet.myHairID;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		285801E72E4C3B7500A507CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		285801E82E4C3B7500A507CC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		285801CC2E4C3B7300A507CC /* Build configuration list for PBXProject "myHairID" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				285801E72E4C3B7500A507CC /* Debug */,
+				285801E82E4C3B7500A507CC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		285801E42E4C3B7500A507CC /* Build configuration list for PBXNativeTarget "myHairID" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				285801E52E4C3B7500A507CC /* Debug */,
+				285801E62E4C3B7500A507CC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 285801C92E4C3B7300A507CC /* Project object */;
+}
